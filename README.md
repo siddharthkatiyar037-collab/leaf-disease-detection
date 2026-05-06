@@ -8,11 +8,6 @@
 
 An enterprise-grade AI-powered leaf disease detection system featuring a dual-interface architecture: a FastAPI backend service and an interactive Streamlit web application. Built with Meta's Llama Vision models via Groq API, this system provides accurate disease identification, severity assessment, and actionable treatment recommendations for agricultural and horticultural applications.
 
-## System Demo
-
-![Leaf Disease Detection Demo](https://github.com/shukur-alom/leaf-diseases-detect/blob/main/Media/video.gif)
-
-*Experience the power of AI-driven plant health analysis in action*
 
 ## 🎯 Key Features
 
@@ -410,10 +405,6 @@ The analyze_leaf_image_base64 method follows these steps:
 - **🌍 Internationalization**: Add support for multiple languages
 - **📊 Analytics**: Implement usage analytics and performance monitoring
 
-## 📝 License & Legal
-
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for complete terms and conditions.
-
 ### Third-Party Acknowledgments
 - **Groq API**: AI inference platform
 - **Meta Llama Models**: Vision-language models
@@ -421,25 +412,11 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 - **Streamlit**: Interactive web application framework
 - **Python Ecosystem**: NumPy, Pillow, and other supporting libraries
 
-## 📞 Support & Community
-
-### Getting Help
-- **📚 Documentation**: Complete guides in this README
-- **🐛 Bug Reports**: [GitHub Issues](https://github.com/shukur-alom/leaf-diseases-detect/issues)
-- **💡 Feature Requests**: [GitHub Discussions](https://github.com/shukur-alom/leaf-diseases-detect/discussions)
-- **👥 Community**: Join our developer community for collaboration
-
 ### Professional Support
 - **Commercial Licensing**: Contact for enterprise deployment options
 - **Custom Development**: Specialized features and integrations available
 - **Training & Consulting**: AI model optimization and deployment guidance
 - **Technical Support**: Priority support packages for production deployments
-
-### Contact Information
-- **Project Maintainer**: [@shukur-alom](https://github.com/shukur-alom)
-- **Project Repository**: [leaf-diseases-detect](https://github.com/shukur-alom/leaf-diseases-detect)
-- **Issue Tracking**: GitHub Issues for bug reports and feature requests
-- **Email Support**: Available through GitHub contact options
 
 ## 🔗 Related Resources & References
 
@@ -483,8 +460,7 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 ![Plant Health](https://img.shields.io/badge/Plant%20Health-AI%20Powered-brightgreen?style=for-the-badge&logo=leaf)
 ![Precision Agriculture](https://img.shields.io/badge/Precision%20Agriculture-Innovation-orange?style=for-the-badge&logo=agriculture)
 
-[🚀 **Live Demo**](https://leaf-diseases-detect5.streamlit.app) • [🐛 **Report Issues**](https://github.com/shukur-alom/leaf-diseases-detect/issues) • [💡 **Request Features**](https://github.com/shukur-alom/leaf-diseases-detect/discussions)
-
+[🚀 **Live Demo**](https://leaf-diseases-detect5.streamlit.app) • 
 **Star ⭐ this repository if it helped you protect your plants!**
 
 </div>
